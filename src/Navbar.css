@@ -1,0 +1,50 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo-icon {
+    font-size: 32px;
+    color: white;
+}
+
+.logo h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: white;
+}
+
+.theme {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.theme label {
+    color: #d7d7d7;
+    font-size: 18px;
+}
+
+.theme select {
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, .08);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 10px;
+    outline: none;
+    cursor: pointer;
+    backdrop-filter: blur(12px);
+}
+
+.theme option {
+    background: #111827;
+    color: white;
+}
